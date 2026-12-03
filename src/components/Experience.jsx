@@ -5,8 +5,8 @@ const education = [
     period: "Mars 2026 – d.d",
     title: "Frontend- og fullstack-utvikler under opplæring",
     place: "Kodehode",
-    description:
-      "Teoridelen er fullført. Bygger prosjekter i React, jobber med REST API-er og øver på fullstack-utvikling.",
+    description:      "Teoridelen er fullført, og jeg har bygget flere egne prosjekter i React som henter data fra ekte API-er. Nå ser jeg etter praksisplass der jeg kan bruke det jeg har lært sammen med et team.",
+  
   },
   {
     period: "2011 – 2012",
