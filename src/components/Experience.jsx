@@ -17,6 +17,15 @@ const education = [
 ];
 
 const work = [
+  
+    {
+    period: "Jun – sep 2024",
+    title: "Logistikkoordinator",
+    place: "Lineage, Larvik",
+    description:
+      "Tok imot sjåfører og registrerte transportene i Boltrics. Jeg prioriterte transportene og fordelte rampene etter hvordan det lå an på lageret, og hadde daglig kontakt med kunder og sjåfører på telefon og e-post.",
+  },
+  
   {
     period: "Okt 2021 – nov 2023",
     title: "Lagermedarbeider",
