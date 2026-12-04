@@ -12,13 +12,15 @@ function Hero() {
           </span>
 
           <h1 className="hero__title">Bartlomiej Dawid Tadel</h1>
-          <p className="hero__role">Frontendutvikler fra Sandefjord under opplæring</p>
+          <p className="hero__role">IT og webutvikling under opplæring</p>
 
-          <p className="hero__subtitle">
-            Bygger responsive og brukervennlige nettsider og webapplikasjoner
-            med React, JavaScript, HTML og CSS. Jeg har også erfaring fra
-produksjon og logistikk i bagasjen.
+                 <p className="hero__subtitle">
+            Jeg liker best å finne ut hvorfor noe ikke virker og hjelpe folk
+            videre. Hos Kodehode har jeg lært React, JavaScript, HTML og CSS,
+            og fra lager og logistikk har jeg mange år med kundekontakt og
+            problemløsning.
           </p>
+      
 
           <div className="hero__actions">
             <a href="#prosjekter" className="btn btn-primary">

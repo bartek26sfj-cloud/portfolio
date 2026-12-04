@@ -9,8 +9,7 @@ function Contact() {
           La oss bygge noe <span className="accent-text">sammen</span>
         </h2>
         <p className="contact__subtitle">
-          Ledig for praksisplass, sommerjobb eller prosjekter. Ta gjerne
-          kontakt.
+                    Ledig for praksisplass eller jobb. Ta gjerne kontakt.
         </p>
 
         <div className="contact__actions">
